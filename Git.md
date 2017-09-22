@@ -12,3 +12,5 @@ git push origin master
 ```
 
 4. Done
+
+5. Make sure to fork the repository so it'll show on your github profile (good for employers)
