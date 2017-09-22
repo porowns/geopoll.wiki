@@ -13,4 +13,4 @@ git push origin master
 
 4. Check that it shows your account & commit in the project commits
 
-5. Make sure to fork the repository so it'll show on your github profile (good for employers)
+5. Make sure to fork the repository so it'll show on your github profile (good for resume)
