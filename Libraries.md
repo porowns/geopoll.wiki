@@ -1,3 +1,3 @@
 - Flask
 - Python Google Maps
-- SQLAlchemy
+- SQLAlchemy (flask extension)
