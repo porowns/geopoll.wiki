@@ -1,1 +1,3 @@
-- 
+- Flask
+- Python Google Maps
+- SQLAlchemy
