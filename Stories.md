@@ -1,5 +1,5 @@
 User Accounts
-- User account is required to create a poll.
+- User is required to create an account before creating a poll.
 - Can create, update, and delete a user account.
 
 Polls
