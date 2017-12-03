@@ -9,6 +9,7 @@ Polls
 - Create poll response (kaleb)
 - View poll (kaleb)
 - View poll responses (kaleb)
+- Edit poll ()
 - Create question // Add question to poll (kaleb)
 
 Stories are subject to change, they'll be broken down in future iterations.
