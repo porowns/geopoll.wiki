@@ -17,5 +17,3 @@ Tests
 - Create poll test (keaton)
 - Create poll response test (keaton)
 - Create account test (keaton) 
-
-Stories are subject to change, they'll be broken down in future iterations.
