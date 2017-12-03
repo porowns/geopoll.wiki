@@ -11,10 +11,11 @@ Polls
 - View poll responses (kaleb)
 - Edit poll (kaleb)
 - Create question // Add question to poll (kaleb)
+- Geolocation on Poll Response submit (kaleb maybe)
 
 Tests
-- Create poll test
-- Create poll response test
-- Create account test
+- Create poll test (keaton)
+- Create poll response test (keaton)
+- Create account test (keaton) 
 
 Stories are subject to change, they'll be broken down in future iterations.
