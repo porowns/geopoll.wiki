@@ -9,7 +9,7 @@ Polls
 - Create poll response (kaleb)
 - View poll (kaleb)
 - View poll responses (kaleb)
-- Edit poll
+- Edit poll (kaleb)
 - Create question // Add question to poll (kaleb)
 
 Tests
