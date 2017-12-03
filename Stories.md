@@ -1,15 +1,14 @@
 User Accounts
-- User is required to create an account before creating a poll.
-- Can create, update, and delete a user account.
+- Create account (nick)
+- View account (nick)
+- Update account (nick)
+- Sign in (nick)
 
 Polls
-- Can create a poll with default options and custom questions, and a randomly generated link.
-- Can update a poll
-- Can remove a poll
-- Can view a poll. Will display results if you have voted, questions to answer if not.
-
-Results
-- Can view a polls results, displayed by pie charts, maps, and other structures.
-
+- Create poll (keaton)
+- Create poll response (kaleb)
+- View poll (kaleb)
+- View poll responses (kaleb)
+- Create question // Add question to poll (kaleb)
 
 Stories are subject to change, they'll be broken down in future iterations.
