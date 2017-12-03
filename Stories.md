@@ -12,4 +12,9 @@ Polls
 - Edit poll ()
 - Create question // Add question to poll (kaleb)
 
+Tests
+- Create poll test
+- Create poll response test
+- Create account test
+
 Stories are subject to change, they'll be broken down in future iterations.
