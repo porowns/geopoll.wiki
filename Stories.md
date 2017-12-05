@@ -11,7 +11,7 @@ Polls
 - View poll responses (kaleb)
 - Edit poll (kaleb)
 - Create question // Add question to poll (kaleb)
-- Geolocation on Poll Response submit (kaleb maybe)
+- Geolocation on Poll Response submit (keaton)
 
 Tests
 - Create poll test (keaton)
