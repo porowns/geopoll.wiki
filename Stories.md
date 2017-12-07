@@ -9,8 +9,8 @@ Polls
 - Create poll response (kaleb)
 - View poll (kaleb)
 - View poll responses (kaleb)
-    - Pie chart for choice questions
-    - All responses for response questions
+    - Pie chart for choice questions (kaleb)
+    - All responses for response questions (kaleb)
 - Edit poll (kaleb)
 - Create question // Add question to poll (kaleb)
 - Geolocation on Poll Response submit (keaton)
