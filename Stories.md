@@ -19,3 +19,6 @@ Tests
 - Create poll test (keaton)
 - Create poll response test (keaton)
 - Create account test (keaton) 
+
+There were also numerous utility functions that were written by all parts of the team that helped with different peoples task. For example, 
+- Getting a list of the geolocation responses (kaleb)
